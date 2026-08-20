@@ -1,37 +1,17 @@
-# ESP32 Smart Wi-Fi Control Dashboard
+# ESP32 Projects
 
-A web-based ESP32 project that creates a Wi-Fi access point and hosts a responsive dashboard for controlling two GPIO outputs. Users can connect directly to the ESP32 through its wireless network and switch connected devices on or off using any web browser—no internet connection required.
+Hey! 👋
 
-HOW TO USE 
-<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/6f4a5080-67df-40a8-9b19-95d7f99603d9" />
+I've made different kinds of projects using the **ESP32**, and this repository is a collection of all those projects.
 
-### Features
+Each project explores different ideas, features, and ways of using the ESP32. Feel free to look around, try out the projects, and use them as inspiration for your own builds.
 
-* ESP32 operates as a Wi-Fi Access Point (AP)
-* Built-in HTTP web server
-* Modern, responsive web interface
-* Control of two GPIO outputs independently
-* Real-time ON/OFF status display
-* Works from any smartphone, tablet, or computer with a web browser
+More projects will be added over time! 🚀
 
-### Hardware
+## Projects
 
-* ESP32 Development Board
-* Two LEDs or relay modules
-* Current-limiting resistors (for LEDs)
-* Jumper wires
+This repository contains various ESP32 projects, including experiments, prototypes, and practical builds.
 
-### Pin Configuration
+Check the individual project folders for their code, documentation, and instructions.
 
-* GPIO 25 – Device 1
-* GPIO 32 – Device 2
-
-### How It Works
-
-1. Upload the code to the ESP32.
-2. Power on the board.
-3. Connect to the Wi-Fi network created by the ESP32.
-4. Open the displayed IP address in a web browser.
-5. Use the dashboard to control the connected devices.
-
-This project is ideal for learning ESP32 networking, embedded web servers, GPIO control, and basic IoT concepts.
+Happy building! 🔧
